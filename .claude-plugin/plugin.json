@@ -1,0 +1,20 @@
+{
+  "name": "apresentacao-deck",
+  "version": "1.0.0",
+  "description": "Deck executivo em HTML gerado por Python a partir dos dados, com cada número refeito por um segundo caminho e uma conferência de tela que reprova slide quebrado.",
+  "author": {
+    "name": "Luca Neves",
+    "url": "https://github.com/luca-neves"
+  },
+  "homepage": "https://github.com/luca-neves/apresentacao-deck",
+  "repository": "https://github.com/luca-neves/apresentacao-deck",
+  "license": "MIT",
+  "keywords": [
+    "apresentacao",
+    "deck",
+    "slides",
+    "python",
+    "dados",
+    "playwright"
+  ]
+}

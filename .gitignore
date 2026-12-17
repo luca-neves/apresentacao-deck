@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+base/
+saida/
+conferencia/
+
+# gerado pela semente ao rodar
+skills/apresentacao-deck/modelo/*.html

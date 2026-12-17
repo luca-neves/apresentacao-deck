@@ -1,0 +1,15 @@
+{
+  "name": "apresentacao-deck",
+  "description": "Deck executivo em HTML gerado por Python a partir dos dados, com cada número refeito por um segundo caminho e uma conferência de tela que reprova slide quebrado.",
+  "owner": {
+    "name": "Luca Neves",
+    "url": "https://github.com/luca-neves"
+  },
+  "plugins": [
+    {
+      "name": "apresentacao-deck",
+      "source": "./",
+      "description": "Deck executivo em HTML gerado por Python a partir dos dados, com cada número refeito por um segundo caminho e uma conferência de tela que reprova slide quebrado."
+    }
+  ]
+}
